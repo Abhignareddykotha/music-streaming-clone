@@ -22,9 +22,14 @@ A simple and responsive music streaming web app inspired by modern music platfor
 
 ## 📸 Screenshots
 
-### Main Music Player UI
-![Music Player](screenshot.png)
+### Song 1
+![Song 1](song%201.png)
 
+### Song 2
+![Song 2](song%202.png)
+
+### Song 3
+![Song 3](song%203.png)
 ---
 
 ## ⚙️ How It Works
