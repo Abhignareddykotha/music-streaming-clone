@@ -44,3 +44,12 @@ A simple and responsive music streaming web app inspired by modern music platfor
 
 ## 📌 Project Purpose
 Built as a frontend practice project to improve UI design, responsiveness, and JavaScript functionality skills.
+
+---
+## Run the Project
+
+1. Download the repository ZIP
+2. Extract the files
+3. Open `index.html` in your browser
+
+---
